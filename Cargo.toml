@@ -1,0 +1,32 @@
+[package]
+name = "moyavox-lite"
+version = "0.1.0"
+edition = "2021"
+description = "moyavox Lite — WezTerm voice input tool (SenseVoice offline transcription)"
+
+[dependencies]
+cpal = "0.15"
+hound = "3.5"
+sherpa-onnx = "1.13"
+clap = { version = "4", features = ["derive"] }
+dirs = "5"
+rust-i18n = "4"
+chinese-number = "0.7.8"
+toml = "0.8"
+serde = { version = "1", features = ["derive"] }
+log = "0.4"
+
+[package.metadata.i18n]
+base_language = "en"
+locales = ["zh-CN"]
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = ["Win32_System_Time", "Win32_System_Threading", "Win32_Foundation"] }
+
+[lib]
+name = "moyavox"
+path = "src/lib.rs"
+
+[[bin]]
+name = "moyavox-lite"
+path = "src/bin/moyavox-lite.rs"
