@@ -1,0 +1,5 @@
+# Chinese (Simplified) translations
+_version: 1
+available_models: "可用的 ASR 模型:"
+error_with_msg: "错误: {error}"
+sensevoice_description: "  {name:<20} SenseVoice 离线模型（多语言）"

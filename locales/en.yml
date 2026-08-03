@@ -1,0 +1,5 @@
+# English translations
+_version: 1
+available_models: "Available ASR models:"
+error_with_msg: "Error: {error}"
+sensevoice_description: "  {name:<20} SenseVoice offline model (multilingual)"
