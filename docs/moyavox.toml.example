@@ -1,0 +1,25 @@
+# ── moyavox-lite 配置文件 ──
+#
+# 自动搜索路径（按优先级）：
+#   1. --config <PATH> CLI 参数
+#   2. MOYAVOX_* 环境变量（进程级临时覆盖）
+#   3. ~/.moyavox.toml（用户持久化配置）
+#   4. {exe_dir}/moyavox.toml（安装目录默认配置）
+#   5. 内置默认值（空 Config，全部 fallback 到各模块硬编码默认路径）
+#
+# 所有字段均为可选。未设置的字段 fallback 到下一优先级。
+
+# ── 模型选中状态 + 路径（空 = 自动决议） ──────
+
+[models.free]                 # SenseVoice 离线模型
+active = "sensevoice"         # 当前选中
+sensevoice = ""               # 路径覆盖，空=自动决议
+
+[models.punctuation]          # 标点恢复（可选）
+active = "ct-transformer-zh-en"      # 当前选中
+ct-transformer-zh-en = ""            # 路径覆盖
+
+# ── 日志 ──────────────────────────────────────
+
+[logging]
+level = "info"                # off / error / warn / info / debug / trace
